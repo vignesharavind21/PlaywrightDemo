@@ -1,0 +1,11 @@
+{
+    "username" : "vignesh@gmail.com",
+    "password" : "admin123",
+    "name" : "Vignesh",
+    "country": ["cypress", "algeria", "india"],
+    "address" : {
+        "area" : "HSR",
+        "city" : "Bangalore",
+        "pincode": 556677
+    }
+}
