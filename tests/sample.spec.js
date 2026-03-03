@@ -12,14 +12,14 @@ test ("My second test", async function({page})
 )
 
 test("My third test", async function ({page}){
-    expect("Hello World").toContain("No");
+    expect("Hello World").toContain("World");
 })
 
 test("My fourth test", async function ({page}){
     expect(true).toBeTruthy();
 })
 
-test.skip("My fifth test", async function ({page}){
+test("My fifth test", async function ({page}){
     expect(true).toBeTruthy();
 })
 
